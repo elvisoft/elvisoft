@@ -1,8 +1,7 @@
 # 💫 Sobre mi:
 🔭 Desarrollador Full Stack 15 años de experiencia en desarrollo de aplicaciones web y moviles para empresas privadas, organismos gubernamentales y clientes internacionales. Especializado en tecnologias como .NET, Node.js, Angular, React, Spring Boot, entre otras. Fuerte enfoque en desarrollo backend, bases de datos, arquitectura de software y diseño responsivo. Autodidacta, resolutivo y comprometido con la mejora continua.
 
-## 💻 Portafolio y mas datos:
-## https://webgratis.com.ar/cv/elvism 
+## 💻 CV completo: https://webgratis.com.ar/cv/elvism 
 
 ## 🌐 Mis redes Sociales:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/elvisoftbeta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/elvisoft) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/elvisoft) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@elvisoftbeta) 
